@@ -13,6 +13,13 @@
 
 ---
 
+## v0.1.1 (2026-04-09)
+
+### Changes
+- Added `Git-Quest.md` to track command history.
+
+---
+
 ## Overview
 This document tracks important updates, changes, and milestones during the Git Quest Programming Challenge.
 
@@ -43,6 +50,4 @@ Each release should include:
 - Version number  
 - Date  
 - Added / Changed / Fixed sections  
-- Short explanation of updates  
-
----
+- Short explanation of updates
