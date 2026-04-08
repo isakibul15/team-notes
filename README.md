@@ -4,31 +4,43 @@
 This repository documents my journey through the **Git Quest Programming Challenge**. The goal of this challenge is to strengthen version control skills, improve collaboration practices, and maintain organized project structures using Git.
 
 ## Getting Started
-I have begun the challenge by setting up the initial project structure.
+The challenge has been initialized with a structured approach to documentation and collaboration.
 
-### Initial Step
-- Created a folder named **`team-notes`**
+### Initial Setup
+- Repository initialized  
+- Created **`team-notes`** folder  
+- Added:
+  - `meeting-notes.md` for tracking discussions  
+  - `release-notes.md` for tracking updates  
 
 ## Team Notes
-The `team-notes` directory will be used to:
-- Store shared ideas and planning documents  
-- Keep track of progress and discussions  
-- Maintain notes relevant to different stages of the challenge  
+The `team-notes` folder is used to organize project-related documentation:
+
+### 📌 meeting-notes.md
+- Records discussions and meeting summaries  
+- Tracks decisions and action items  
+
+### 📌 release-notes.md
+- Logs versions and updates  
+- Tracks progress and milestones  
 
 ## Objectives
-- Practice Git fundamentals (commits, branches, merges)
-- Improve repository organization
-- Document progress clearly
-- Collaborate effectively using structured notes
+- Practice Git workflows (commit, branch, merge)
+- Maintain clean repository structure  
+- Track progress systematically  
+- Improve documentation habits  
 
 ## Progress
 - [x] Initialized repository  
 - [x] Created `team-notes` folder  
-- [ ] Continue with upcoming Git Quest tasks  
+- [x] Added meeting and release notes files  
+- [ ] Continue Git Quest tasks  
 
 ## Next Steps
-- Add detailed notes inside `team-notes`
-- Begin working on challenge tasks
-- Track progress regularly
+- Add detailed entries in meeting notes  
+- Update release notes with changes  
+- Proceed with next stages of the challenge  
 
 ---
+
+*This repository will evolve as progress continues through the Git Quest challenge.*
