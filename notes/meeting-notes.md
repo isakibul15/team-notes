@@ -1,59 +1,16 @@
 # Meeting Notes
 
-## Overview
-This document contains notes from meetings and discussions related to the Git Quest Programming Challenge.
+## 2026-04-08: Project Kick-off
 
----
+### Attendees
+- Project Lead
+- Development Team
 
-## Meeting Template
+### Agenda
+1.  Review project goals and objectives.
+2.  Discuss initial setup and repository structure.
+3.  Plan next steps for the Git Quest challenge.
 
-### Date:
-YYYY-MM-DD  
-
-### Participants:
-- Name 1  
-- Name 2  
-
-### Agenda:
-- Topic 1  
-- Topic 2  
-
-### Discussion Points:
-- Key point 1  
-- Key point 2  
-
-### Decisions Made:
-- Decision 1  
-- Decision 2  
-
-### Action Items:
-- [ ] Task 1 — Assigned to: Name  
-- [ ] Task 2 — Assigned to: Name  
-
----
-
-## Meeting Log
-
-### Meeting 1
-**Date:** YYYY-MM-DD  
-
-**Participants:**  
-- TBD  
-
-**Agenda:**  
-- Project initialization  
-- Repository structure  
-
-**Discussion Points:**  
-- Created `team-notes` folder  
-- Decided to document progress and collaboration  
-
-**Decisions Made:**  
-- Use structured notes for tracking progress  
-- Maintain separate files for release and meeting notes  
-
-**Action Items:**  
-- [ ] Add detailed notes to repository  
-- [ ] Start next Git Quest tasks  
-
----
+### Decisions
+- The team will follow the Git Quest guidelines for all tasks.
+- Commits will be small, frequent, and have descriptive messages.
