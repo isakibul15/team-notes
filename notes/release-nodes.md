@@ -1,5 +1,18 @@
 # Release Notes
 
+## v0.1.0 (2026-04-08)
+
+### New Features
+- Initial repository setup with basic documentation structure.
+- Added `README.md` with project overview and objectives.
+- Created `meeting-notes.md` and `release-notes.md`.
+
+### Changes
+- Updated `README.md` to reflect the detailed project structure.
+- Added initial content to `meeting-notes.md`.
+
+---
+
 ## Overview
 This document tracks important updates, changes, and milestones during the Git Quest Programming Challenge.
 
