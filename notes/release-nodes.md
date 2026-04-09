@@ -1,15 +1,19 @@
-# Release Notes - Main Branch Updates
+# Release Notes - Git Quest Tracking
 
-## Latest Updates (2026-04-09)
+## v0.1.2 (2026-04-09) - Template & Updates
+This release includes standardized template format with main branch improvements.
 
-### Important Changes
-- Main branch receives critical updates
-- Enhanced documentation structure
-- Improved process workflows
+### New Features
+- Standardized release template format
+- Enhanced version tracking structure
+- Improved change documentation
+- Main branch improvements and documentation enhancements
 
-### Main Branch Improvements
-- Added comprehensive release tracking
-- Updated documentation standards
+### Changes
+- Updated release template with consistent formatting
+- Added template sections for better organization
+- Enhanced documentation structure for team coordination
+- Improved process workflows and tracking
 
 ---
 
