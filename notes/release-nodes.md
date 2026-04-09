@@ -1,4 +1,18 @@
-# Release Notes
+# Release Notes - Feature/Release Template
+
+## v0.1.2 (2026-04-09) - Template Draft
+This is the template version for standardized release tracking.
+
+### New Features
+- Standardized release template format
+- Enhanced version tracking structure
+- Improved change documentation
+
+### Changes
+- Updated release template with consistent formatting
+- Added template sections for better organization
+
+---
 
 ## v0.1.0 (2026-04-08)
 
