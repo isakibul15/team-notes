@@ -34,13 +34,30 @@ The `team-notes` folder is used to organize project-related documentation:
 - [x] Initialized repository  
 - [x] Created `team-notes` folder  
 - [x] Added meeting and release notes files  
-- [ ] Continue Git Quest tasks  
+- [x] Task 1: Git basics (version, config, commit)
+- [x] Task 2: Simplified commit workflow
+- [x] Task 3: Meaningful commit messages
+- [x] Task 4: Repository inspection (status, diff, log, show)
+- [x] Task 5: Feature branch workflow and clean merge
+- [ ] Continue with remaining Git Quest tasks  
+
+## Key Learnings
+- **Commits**: Clear, descriptive messages following conventional commit format
+- **Branching**: Feature branches (feature/*) for organized development
+- **Inspection**: Using `git status`, `git diff`, `git log`, and `git show` for repository analysis
+- **Merging**: Clean merges from feature branches back to main
 
 ## Next Steps
-- Add detailed entries in meeting notes  
-- Update release notes with changes  
-- Proceed with next stages of the challenge  
+- Continue with advanced Git workflows
+- Implement rebasing and cherry-picking
+- Practice collaborative workflows with multiple developers
+- Maintain clean commit history
 
 ---
 
 *This repository will evolve as progress continues through the Git Quest challenge.*
+
+## Task 6: Interactive Staging
+This task demonstrates the use of `git add -p` for interactive staging of changes.
+- Allows selective staging of specific sections
+- Provides granular control over what gets committed
