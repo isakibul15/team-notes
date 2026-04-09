@@ -64,3 +64,10 @@ Following conventional commits:
 
 *Last Updated: April 9, 2026*
 *All commands executed and verified during Git Quest Programming Challenge*
+
+## Phase 4: Interactive Staging with git add -p
+
+16. `git add -p` - Started interactive staging mode
+    - Allows per-hunk staging decisions
+    - Useful for splitting unrelated changes into separate commits
+    - Commands: y (yes), n (no), s (split), e (edit), ? (help)

@@ -56,3 +56,8 @@ The `team-notes` folder is used to organize project-related documentation:
 ---
 
 *This repository will evolve as progress continues through the Git Quest challenge.*
+
+## Task 6: Interactive Staging
+This task demonstrates the use of `git add -p` for interactive staging of changes.
+- Allows selective staging of specific sections
+- Provides granular control over what gets committed
