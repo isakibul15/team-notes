@@ -43,4 +43,7 @@ The `team-notes` folder is used to organize project-related documentation:
 
 ---
 
-*This repository will evolve as progress continues through the Git Quest challenge.*
+*This repository will evolve as progress continues through the Git Quest challenge.*## Inspection Log
+
+## Updates
+- Task 5: Feature branch workflow completed
