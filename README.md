@@ -61,3 +61,7 @@ The `team-notes` folder is used to organize project-related documentation:
 This task demonstrates the use of `git add -p` for interactive staging of changes.
 - Allows selective staging of specific sections
 - Provides granular control over what gets committed
+
+## Collaborator's Addition
+- Worked on feature X
+- Updated documentation
