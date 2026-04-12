@@ -88,8 +88,8 @@ This project documents the **successful completion** of the Git Quest Programmin
 
 ```
 ╔════════════════════════════════════════════════════════════╗
-║     🏆 GIT QUEST PROGRAMMING CHALLENGE 🏆                   ║
-║                CERTIFICATE OF COMPLETION                     ║
+║     🏆 GIT QUEST PROGRAMMING CHALLENGE 🏆                  ║
+║                CERTIFICATE OF COMPLETION                    ║
 ╚════════════════════════════════════════════════════════════╝
 
 📜 CERTIFIED TO:
