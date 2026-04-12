@@ -89,12 +89,6 @@ The official certificate of completion - successfully completed all Git Quest ch
 
 **Certificate Archive:** [../git-quest-certificate.zip](../git-quest-certificate.zip)
 
-### 📸 Certificate Snapshots
-
-![First Boot Configuration](../First%20Boot.png)
-
-![Laying the Foundation](../Laying%20the%20Foundation.png)
-
 ### 📋 Submission Package
 Complete submission documentation:
 - [FINAL_SUBMISSION_PACKAGE.md](../FINAL_SUBMISSION_PACKAGE.md)
