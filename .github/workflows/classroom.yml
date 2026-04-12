@@ -136,7 +136,7 @@ jobs:
           [ "$FAIL" -gt 5 ] && exit 1 || true
       - name: Upload Certificate
         if: always()
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: git-quest-certificate
           path: CERTIFICATE.md
