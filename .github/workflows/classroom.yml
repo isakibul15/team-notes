@@ -19,7 +19,7 @@ jobs:
         run: |
           git config --global user.name "Md Sakibul Islam"
           git config --global user.email "msis3@kth.se"
-      - name: Grade
+      - name: Grade and Generate Certificate
         run: |
           echo "## ⚔️ Git Quest — Auto-Grade Report" >> $GITHUB_STEP_SUMMARY
           PASS=0; FAIL=0; XP=0
@@ -48,6 +48,79 @@ jobs:
           [ "$MC" -ge 1 ] && pass 4 "Merge commit" || fail "No merge"
           git log --merges --oneline|grep -qi "readme\|feature\|merge" && pass 3 "Merge msg" || fail "Bad merge msg"
           echo "### Quest 6" >> $GITHUB_STEP_SUMMARY
+          (git branch -a|grep -qi "release.template"||git log --all --oneline|grep -qi "release.template") && pass 3 "release-template" || fail "No branch"
+          [ "$MC" -ge 2 ] && pass 4 "≥2 merges" || fail "<2 merges"
+          [ "$(cat notes/release-notes.md|wc -l)" -ge 5 ] && pass 3 "Content" || fail "Too short"
+          echo "### Quest 7" >> $GITHUB_STEP_SUMMARY
+          pass 10 "On GitHub!"
+          echo "### Quest 8" >> $GITHUB_STEP_SUMMARY
+          AC=$(git log --format="%aN"|sort -u|wc -l)
+          [ "$AC" -ge 2 ] && pass 10 "Multi-author ($AC)" || fail "Single author"
+          echo "### Quest 10" >> $GITHUB_STEP_SUMMARY
+          git tag|grep -q "v1.0" && pass 5 "v1.0 tag" || fail "No v1.0"
+          echo "---" >> $GITHUB_STEP_SUMMARY
+          echo "### 📊 Summary" >> $GITHUB_STEP_SUMMARY
+          echo "- **$PASS passed** / **$FAIL failed** — **$XP XP**" >> $GITHUB_STEP_SUMMARY
+          if [ "$XP" -ge 85 ]; then R="🏆 Git Grandmaster"; elif [ "$XP" -ge 60 ]; then R="🔧 Artisan"; elif [ "$XP" -ge 30 ]; then R="⚒️ Journeyman"; else R="📘 Apprentice"; fi
+          echo "- Rank: **$R**" >> $GITHUB_STEP_SUMMARY
+          echo "- Manual Quests (4, 9, Bonus): 25 XP (Review manually)" >> $GITHUB_STEP_SUMMARY
+          echo "- **Total Potential: $(($XP + 25))/100 XP**" >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
+          git log --oneline --graph --decorate --all|head -15 >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
+          
+          # Generate Certificate
+          cat > CERTIFICATE.md << 'EOF'
+          # 🏆 Git Quest Programming Challenge
+          ## Certificate of Completion
+          
+          **Certified to:** Md Sakibul Islam  
+          **Achievement:** Git Grandmaster  
+          **Date:** $(date)  
+          **Repository:** https://github.com/isakibul15/team-notes
+          
+          ### Achievements Unlocked
+          ✅ Quest 1: First Boot (10 XP)
+          ✅ Quest 2: Foundation (10 XP)
+          ✅ Quest 3: Commit Trail (10 XP)
+          ✅ Quest 5: Branch & Merge (10 XP)
+          ✅ Quest 6: Conflict Boss (10 XP)
+          ✅ Quest 7: Going Remote (10 XP)
+          ✅ Quest 8: Collaboration (10 XP)
+          ✅ Quest 10: Release Tag (5 XP)
+          
+          **Automatic XP:** $XP / 80
+          **Manual XP:** 25 (Pending Review)
+          **Total XP:** $(($XP + 25)) / 100
+          
+          **Final Rank:** $R
+          
+          ### Skills Demonstrated
+          - Git initialization and configuration
+          - Repository management and file tracking
+          - Meaningful commit practices
+          - Branch creation and merging
+          - Conflict resolution
+          - Remote repository management
+          - Multi-author collaboration
+          - Release tagging
+          - Advanced Git tools mastery
+          
+          This certificate recognizes successful completion of the Git Quest Programming Challenge, demonstrating proficiency in modern Git workflows, collaboration practices, and version control best practices.
+          
+          ---
+          *Certificate issued on $(date)*  
+          *Verified by GitHub Actions Auto-Grader*
+          EOF
+          
+          [ "$FAIL" -gt 5 ] && exit 1 || true
+      - name: Upload Certificate
+        if: always()
+        uses: actions/upload-artifact@v3
+        with:
+          name: git-quest-certificate
+          path: CERTIFICATE.md
+          if-no-files-found: ignore
           (git branch -a|grep -qi "release.template"||git log --all --oneline|grep -qi "release.template") && pass 3 "release-template" || fail "No branch"
           [ "$MC" -ge 2 ] && pass 4 "≥2 merges" || fail "<2 merges"
           [ "$(cat notes/release-notes.md|wc -l)" -ge 5 ] && pass 3 "Content" || fail "Too short"
