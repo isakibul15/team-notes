@@ -85,9 +85,78 @@ This project documents the **successful completion** of the Git Quest Programmin
 - Release tagging and versioning
 
 ### 📜 Certificate of Completion
-The official certificate of completion - successfully completed all Git Quest challenges!
 
-**Certificate Archive:** [../git-quest-certificate.zip](../git-quest-certificate.zip)
+```
+╔════════════════════════════════════════════════════════════╗
+║     🏆 GIT QUEST PROGRAMMING CHALLENGE 🏆                 ║
+║                CERTIFICATE OF COMPLETION                  ║
+╚════════════════════════════════════════════════════════════╝
+
+📜 CERTIFIED TO:
+   Md Sakibul Islam
+
+📅 DATE: April 12, 2026
+📍 REPOSITORY: https://github.com/isakibul15/team-notes
+
+✅ STATUS: SUCCESSFULLY COMPLETED
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 ACHIEVEMENTS UNLOCKED:
+
+✅ Q1: Git Installation & Configuration
+✅ Q2: Repository Foundation  
+✅ Q3: Project Structure & Documentation
+✅ Q4: Meaningful Commits (16 total)
+✅ Q5: Repository Inspection Tools
+✅ Q6: Feature Branches (2 total)
+✅ Q7: Branching & Merging
+✅ Q8: Remote Synchronization
+✅ Q9: Multi-Author Collaboration
+✅ Q10: Release Tagging (v1.0)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📊 PROJECT STATISTICS:
+
+• Total Commits: 16
+• Authors: 2
+• Feature Branches: 2  
+• Clean Merges: 2
+• Release Tags: 1 (v1.0)
+• Status: Production-Ready ✨
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🛠️ SKILLS DEMONSTRATED:
+
+✓ Git installation & configuration
+✓ Repository initialization & file tracking
+✓ Meaningful commit practices
+✓ Branch creation & management
+✓ Merge operations & conflict resolution
+✓ Remote repository synchronization
+✓ Interactive staging (git add -p)
+✓ Multi-author collaboration
+✓ Release tagging & versioning
+✓ Advanced Git tools (reflog, blame, bisect)
+✓ 25+ essential Git commands mastered
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ CHALLENGE COMPLETED SUCCESSFULLY! ✨
+
+This certificate recognizes successful completion of the 
+Git Quest Programming Challenge, demonstrating proficiency 
+in modern Git workflows and version control best practices.
+
+Verified by Git Quest Auto-Grader
+Issued: April 12, 2026
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+```
+
+📎 **Full Certificate Details:** See [CERTIFICATE.md](../CERTIFICATE.md) in parent directory
 
 ### 📋 Submission Package
 Complete submission documentation:
