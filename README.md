@@ -85,14 +85,15 @@ This project documents the **successful completion** of the Git Quest Programmin
 - Release tagging and versioning
 
 ### 📜 Certificate of Completion
-The official certificate of completion is available in the parent directory:
-- **Certificate Details:** [../CERTIFICATE.md](../CERTIFICATE.md)
-- **Certificate Archive:** [../git-quest-certificate.zip](../git-quest-certificate.zip)
+The official certificate of completion - successfully completed all Git Quest challenges!
 
-### 📸 Progress Screenshots
-Journey through the challenge completion:
-- [Quest 1: First Boot Configuration](../First%20Boot.png)
-- [Quest 2: Laying the Foundation](../Laying%20the%20Foundation.png)
+**Certificate Archive:** [../git-quest-certificate.zip](../git-quest-certificate.zip)
+
+### 📸 Certificate Snapshots
+
+![First Boot Configuration](../First%20Boot.png)
+
+![Laying the Foundation](../Laying%20the%20Foundation.png)
 
 ### 📋 Submission Package
 Complete submission documentation:
