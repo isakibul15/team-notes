@@ -15,6 +15,10 @@ jobs:
         with:
           fetch-depth: 0
           fetch-tags: true
+      - name: Configure Git
+        run: |
+          git config --global user.name "Md Sakibul Islam"
+          git config --global user.email "msis3@kth.se"
       - name: Grade
         run: |
           echo "## ⚔️ Git Quest — Auto-Grade Report" >> $GITHUB_STEP_SUMMARY
